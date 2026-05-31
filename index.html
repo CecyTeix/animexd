@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./imgs/favicon.ico" type="image/x-icon">
+    <title>AnimeXd</title>
+</head>
+<body>
+    <header class="cabecalho">
+        <h1>AnimeXd</h1>
+        <nav id="navegacao" class="navegacao">
+            <label for="pesquisa"></label><br>
+            <input type="text" id="pesquisa" name="pesquisa" placeholder="Pesquise por gênero" minlength="1">
+            <button><img src="./imgs/lupa.png" alt="Imagem lupa"></button>
+        </nav>
+    </header>
+    <main class="corpo">
+        <h2>Insira as informações para cadastro</h2>
+            <form class="formulario" id="formulario">
+                <div class="campo">
+                    <label for="titulo">Título do Anime: </label><br>
+                    <input type="text" id="titulo" name="titulo" placeholder="Digite o título do anime" required>
+                    <br>
+                </div>
+                <div class="campo">
+                    <label for="genero">Gênero do Anime: </label><br>
+                    <input type="text" id="genero" name="genero" placeholder="Digite o gênero do anime" required>
+                    <br>
+                </div>
+                <div class="campo">
+                    <label for="protagonista">Protagonista: </label><br>
+                    <input type="text" id="protagonista" name="protagonista" placeholder="Digite o nome do protagonista" required>
+                    <br>
+                </div>
+                <div class="campo">
+                    <label for="foto">Imagem do Anime: </label><br>
+                    <input type="url" id="foto" name="foto" placeholder="Link da imagem do anime" required>
+                    <br>
+                </div>
+                <button>Cadastrar</button>
+            </form>
+
+        <section class="container" id="container"></section>
+    </main>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
