@@ -539,11 +539,19 @@ input::placeholder {
     }
 
     .formulario {
-        width: 92%;
-        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
     }
 
-    .campo input {
+    .formulario .campo {
+        width: 100%;
+    }
+
+    .formulario .campo input {
+        width: 100%;
+    }
+
+    .formulario button {
         width: 100%;
     }
 
